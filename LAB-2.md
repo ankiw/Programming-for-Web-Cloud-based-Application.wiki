@@ -15,19 +15,30 @@ With bootstrap
 2.  Build your online resume1.Header  with  your  name,  picture  and  working  links  of  contact  details(like  LinkedIn,  email arranged horizontally)2.Horizontal  navbar(using  flex  box)  as  well  as  vertical  navbar(vertical  nav-bar  occupies  one third  of  total  page  width).  Both  contain  links  for  individual  sections(  education,  skills,  work experience, projects)) of the content3.Describe  each  individual  section  of  content(occupies  two  third  of  space  adjacent  to  vertical navigation bar) mentioned in the navigation bars using appropriate elements. 4.Use a footer and include information that you feel is suitable.5.Make the resume responsive and test it with different screen sizes. 6.As the screen size is reduced to smaller size(mobile size)
 a.the   horizontal   navigation   bar   should   disappear   and   be   replaced   by   vertical navigation barb.Vertical  navigation  bar  should  now  occupy  full  width  and  appear  where  horizontal navigation  bar  was  previously  located  I.e.  below  the  header  and  on  top  of  the content instead of being adjacent to it. c.The content which previous occupied two third space should occupy full width now.d.Each  of  the  contact  details  which  were  earlierarranged    horizontally  below  the name should now appear vertically7.Take  screenshots  of  the  resume  at  different  screen  sizes  and  show  that  the  resume  is designed responsively as mentioned.
 
+screenshots  of  the  resume  at  different  screen  sizes: 
+
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output3.PNG]]
 
+
+screenshots  of  the  resume  at  different  screen  sizes:  
+
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output4.PNG]]
 
+
+screenshots  of  the  resume  at  different  screen  sizes:
+
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output5.PNG]]
+
+screenshots  of  the  resume  at  different  screen  sizes :
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output6.PNG]]
 
 
 
 
-3. Build a working 3x3 Tic-Tac-Toegame using JavaScript(OPTIONAL)Bonus points will be given for this optional part.
+3. Build a working 3x3 Tic-Tac-Toegame using JavaScript(OPTIONAL)
+
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/tic.PNG]]
 
