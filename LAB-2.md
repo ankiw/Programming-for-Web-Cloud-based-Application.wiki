@@ -16,9 +16,19 @@ With bootstrap
 a.the   horizontal   navigation   bar   should   disappear   and   be   replaced   by   vertical navigation barb.Vertical  navigation  bar  should  now  occupy  full  width  and  appear  where  horizontal navigation  bar  was  previously  located  I.e.  below  the  header  and  on  top  of  the content instead of being adjacent to it. c.The content which previous occupied two third space should occupy full width now.d.Each  of  the  contact  details  which  were  earlierarranged    horizontally  below  the name should now appear vertically7.Take  screenshots  of  the  resume  at  different  screen  sizes  and  show  that  the  resume  is designed responsively as mentioned.
 
 
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output3.PNG]]
+
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output4.PNG]]
+
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output5.PNG]]
+
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/output6.PNG]]
 
 
 
 
+3. Build a working 3x3 Tic-Tac-Toegame using JavaScript(OPTIONAL)Bonus points will be given for this optional part.
 
-3. Build a working 3x3 Tic-Tac-Toegame using JavaScript(OPTIONAL)Bonus points will be given for this optional part.Push  all the code of your assignment to GitHub. Create  a wiki page for your lab assignment and explain your work in it with proper content and screenshots included in it
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/tic.PNG]]
+
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Document/lab2/tictak.PNG]]
