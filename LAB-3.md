@@ -8,8 +8,14 @@ GithubUserFinder(using API)1.Create an app which makescall to the GitHub API and
  g.Number of followers and names of at least five followers 
  h.Number of public repositories  and names of at least five repositorie
 
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB3/documentation/output1.PNG]]
+
+
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB3/documentation/output1.PNG]]
 
 Choose a username for searching such that the user has at least five followers and five repositories
+
+
 
 
 
