@@ -9,5 +9,3 @@ Once the same colour block obtain in the row it will collapse and user will get 
 
 I have added sound tracks also for collision,pause and game end.
 
-[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%204/DOCUMENT/output.PNG]]
-
