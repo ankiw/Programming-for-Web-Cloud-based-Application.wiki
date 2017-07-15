@@ -4,7 +4,7 @@
 
 This is the Student portal page for admin to access
 
-[[]]
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/adminlogin.PNG]]
 
 
 Admin is trying to add students in student portal
