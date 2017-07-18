@@ -23,4 +23,7 @@ Admin is trying to edit or delete some grades of the student
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/edit.PNG]]
 
-# STUDENT PORTAL
+Student is adding his/her details to the portal
+
+[[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/student%20login.PNG]]
+
