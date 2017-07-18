@@ -6,8 +6,7 @@ This is the Student portal page for admin to access
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/adminlogin.PNG]]
 
-
-Student is adding his/her details to the portal
+This is the Student portal for student to login and adding details
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/student%20login.PNG]]
 
