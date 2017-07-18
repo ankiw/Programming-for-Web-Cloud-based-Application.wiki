@@ -23,7 +23,7 @@ After adding all the student the details should automatically add to mongo DB
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/mongodb.PNG]]
 
-Admin is trying to edit or delete some grades of the student
+Admin is trying to edit or delete some grades of the student 
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%206/Documentaion/edit.PNG]]
 
