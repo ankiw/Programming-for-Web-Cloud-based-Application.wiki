@@ -34,6 +34,6 @@ If the user want to search about the jobs he can use this application will direc
 
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%207/Documentation/aboutJobs.PNG]]
 
-For different trends i should give different result
+For different trends it should give different result
 [[https://github.com/ankiw/Programming-for-Web-Cloud-based-Application/blob/master/Source/LAB%207/Documentation/hospitality.PNG]]
 
